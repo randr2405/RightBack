@@ -1796,7 +1796,7 @@ export default function Home() {
         </div>
       </section>
 
-      <section className="bg-neutral-100 px-6 pt-28 pb-40">
+      <section className="bg-neutral-100 px-6 py-28">
         <motion.div
           initial="hidden"
           whileInView="show"
@@ -1812,20 +1812,19 @@ export default function Home() {
           </p>
         </motion.div>
 
-        <ScrollStack itemDistance={64} itemScale={0.03} itemStackDistance={18} baseScale={0.92} blurAmount={0}>
+                <div className="max-w-6xl mx-auto flex flex-col gap-10">
           {whatWeDo.map((item) => (
-            <ScrollStackItem key={item.title}>
-              <WhatWeDoCard
-                title={item.title}
-                description={item.description}
-                image={item.image}
-                href={item.href}
-              />
-            </ScrollStackItem>
+            <WhatWeDoCard
+              key={item.title}
+              title={item.title}
+              description={item.description}
+              image={item.image}
+              href={item.href}
+            />
           ))}
-        </ScrollStack>
+        </div>
 
-        <p className="text-center pb-28 text-black/60 max-w-2xl mx-auto">
+        <p className="mt-12 text-center text-black/60 max-w-2xl mx-auto">
           Each solution is selected for performance, reliability, and real-world production demands.
         </p>
       </section>
